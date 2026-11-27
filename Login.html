@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Shopnow</title>
+  <link rel="stylesheet" href="Login.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  </head>
+<body>
+  <div class="cabeçalho">
+    <a href="./index.html" target="_self">
+     <img src="./imagens/logo2.png" class="logo" alt="logo"> 
+    </a>
+    <div class="lado">
+      <button id="lupa">
+        <div class="icone">
+          <i class="bi bi-search"></i>
+        </div>
+      </button>
+      <button onclick="history.back()">
+        <div class="icone">
+          <i class="bi bi-x-lg"></i>
+        </div>
+      </button>
+    </div>
+  </div>
+  <div class="centro">
+    <div class="metade">
+      <img src="./imagens/sacola.png" class="sacola">
+      <span class="titulo"><span class="negrito">Shop</span>Now<span/>
+      <p class="subtitulo">Sua loja online sempre com <span class="negrito">voce</span></p>
+      <div class="espaço"> 
+        <div class="icons">
+          <i class="bi bi-truck"></i>
+          <i class="bi bi-shield-check"></i>
+          <i class="bi bi-credit-card"></i>
+        </div>
+       <div class="texto1">
+         <span class="texto">Entrega para todo Brasil </span>
+         <span class="texto"> Compra segura </span>
+         <span class="texto">Diversas formas de pagamento</span>
+       </div>
+      </div>
+    </div>
+      <div class="metade"> 
+        <div class="login">
+          <div class="logcap">
+            <h2 class="title">Bem vindo de volta!</h2>
+            <p class="subtitle">Faça login para continuar suas compras</p>
+          </div>
+          <form class="formulario" action="" method="get">
+            <input type="email" nome="email" id="email" placeholder="Seu e-mail" required>
+            <div class="senha">
+              <input type="password" nome="senha" id="senha" placeholder="Sua senha" required minlength="8">
+              <i class="bi bi-eye" id="olho" onclick="mostrar()"></i>
+            </div>
+            <br>
+            <div class="botao">
+              <input type="checkbox" nome="caixa" id="caixa">
+              <label for="caixa">Lembrar-me</label>
+              <a href="https://youtu.be/dQw4w9WgXcQ?si=WTBUGSweiJBJzmmB" target="_blank" class="link"> Esqueceu a Senha?</a>
+            </div>
+            <button type="submit" id="enviar" onclick="history.back(); loginCompleto()" disabled>Entrar <i class="bi bi-arrow-right-short"></i></button>
+            <br>
+            <span class="divisor">ou</span>
+            <br>
+            <button id="google" onclick="history.back(); loginCompleto()"><i class="bi bi-google"></i>Entrar com o Google</button>
+            <button id="apple" onclick="history.back(); loginCompleto()"><i class="bi bi-apple"></i>Entrar com Apple</button>
+         </form>
+        </div>
+      </div>
+  </div>  
+  <script src="Login.js"></script>
+</body>
+</html>

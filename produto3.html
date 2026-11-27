@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="produtos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+  </head>
+<body>
+  <div class="cabecalho"> 
+    <a href="index.html" target="_self">
+     <img src="./imagens/logo.png"id="simbolo1" alt="logo"> 
+    </a>
+    <div class="lado">
+      <form action="" method="get">
+        <input type="text" id="produto" placeholder="pesquisar produto" required>
+        <button type="submit" id="pesquisa">
+          <img src="./imagens/lupa.png" id="simbolo2" alt="pesquisa">
+        </button>
+      </form>
+      <a href="./Login.html" target="_self">
+        <button id="perfil">
+          <img src="./imagens/perfil.png" id="simbolo3" alt="option">
+        </button>
+      </a>
+    </div>
+  </div>
+  <div class="produto">
+    <div class="metade1">
+      <div class="coluna">
+        <img src="imagens/camisa.jpg"  class="menor" onclick="mudar(0)">
+        <img src="imagens/camisa1.jpg"  class="menor" onclick="mudar(1)">
+        <img src="imagens/camisa2.jpg"  class="menor" onclick="mudar(2)">
+        <img src="imagens/camisa3.jpg"  class="menor" onclick="mudar(3)">
+      </div>
+      <img src="imagens/camisa.jpg" id="maior" class="maior">
+    </div>
+    <div class="metade2">
+      <h2 class="titulo">Camiseta Nirvana</h2>
+    <div class="avaliação">
+      <div class="estrela">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+      </div>
+      <p>4.8 (1248 avaliações)</p>
+    </div>
+      <p class="descrição">Camisa preta do Nirvana, manga curta Estampa frontal com anjo e nome da banda Disponível nos tamanhos P, M e G Tecido confortável para o dia a dia Caimento que varia conforme o tamanho Ideal para fãs de rock e estilo casual </p>
+      <span class="preço">R$38,99</span>
+      <del>R$54,99</del>
+      <p>Em até 12x sem juros</p>
+      <div class="botoes">
+        <div class="cima">
+          <div class="contador">
+            <button class="menos" onclick="diminuir()">—</button>
+            <div id="painel">0</div>
+            <button class="mais" onclick="aumentar()">+</button>
+          </div>
+          <div class="carrinho">
+           <button class="carrinho" id="carrinho" onclick="adicionarCarrinho()" ><i class="bi bi-cart"></i> Adicionar ao carrinho</button>
+           <button class="retirar" id="retirar" onclick="retirarCarrinho()" disabled><i class="bi bi-cart"></i> retirar do carrinho</button>
+          </div>
+        </div>
+        <div class="Comprar">
+          <a href="login.html" id="link"><button class="comprar" onclick="compra(2)"><i class="bi bi-lightning-charge-fill"></i> Comprar Agora</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="layout">
+    <div class="faixa">
+      <div class="div">
+        <i class="bi bi-truck"></i>
+        <div class="texto">
+          <span class="negrito">Frete Grátis</span>
+          <span>para todo o Brasil</span>
+        </div>
+      </div>
+      <div class="div">
+        <i class="bi bi-shield-fill-check"></i>
+        <div class="texto">
+          <span class="negrito">Compra segura</span>
+          <span>site 100% protegido</span>
+        </div>
+      </div>
+      <div class="div">
+        <i class="bi bi-headset"></i>
+        <div class="texto">
+          <span class="negrito">Suporte 24h</span>
+          <span>em todo o Brasil</span>
+        </div>
+       </div>
+    </div>
+    <div class="descrever">
+      <i class="bi bi-info-circle-fill"></i>
+      <span>Descrição</span>
+      <p class="dtext">
+        Nirvana é uma das bandas mais icônicas do rock Símbolo do movimento grunge dos anos 90 Conhecida por músicas que marcaram gerações
+      </p>
+    </div>
+  </div>
+  <h2 class="title">Produtos relacionados</h2>
+  <div class="outros">
+    <div class="falxa">
+      <div class="oproduto">
+      <a href="produto5.html">
+        <img src="imagens/acdc.jpg">
+      </a>
+        <span class="ouproduto">Máquina de costura ACDC</span>
+        <div class="estrela">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        </div>
+        <span>4.8 (1248)</span>
+        <br>
+        <span class="preço1">R$569,99</span>
+      </div>
+      <div class="oproduto">
+      <a href="produto4.html">
+        <img src="imagens/raquete.jpg">
+      </a>
+        <span class="ouproduto">Raquete de tenis</span>
+        <div class="estrela">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        </div>
+        <span>4.8 (1248)</span>
+        <br>
+        <span class="preço1">R$520,50</span>
+      </div>
+      <div class="oproduto">
+      <a href="produto3.html">
+        <img src="imagens/camisa.jpg">
+      </a>
+        <span class="ouproduto">Camiseta Nirvana</span>
+        <div class="estrela">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        </div>
+        <span>4.8 (1248)</span>
+        <br>
+        <span class="preço1">R$38,99</span>
+      </div>
+      <div class="oproduto">
+      <a href="produto9.html">
+        <img src="imagens/bola.jpg">
+      </a>
+        <span class="ouproduto">Bola Trionda copa do mundo</span>
+        <div class="estrela">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        </div>
+        <span>4.8 (1248)</span>
+        <br>
+        <span class="preço1">R$34,99</span>
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+  <div class="barra">
+    <a href="index.html" target="_self">
+      <div class="bbarra">
+      <i class="bi bi-house-door-fill"></i>
+      <span>inicio</span>
+      </div>
+    </a>
+    <label for="produto">
+      <div class="bbarra">
+        <i class="bi bi-search"></i>
+        <span>Pesquisar</span>
+      </div>
+    </label>
+      
+    <div class="carrinho1">
+    <a href="carrinho.html" target="_self">
+      <button class="carro"><i class="bi bi-cart-plus"></i></button>
+    </a>
+    </div>
+    <div class="bbarra">
+      <i class="bi bi-tag"></i>   
+      <span>Ofertas</span>
+    </div>
+    <a href="login.html" target="_self">
+      <div class="bbarra">
+      <i class="bi bi-person"></i>   
+      <span>Perfil</span>
+      </div>
+    </a>
+  </div>
+  <script>
+    const fotos = [
+  "imagens/camisa.jpg",
+  "imagens/camisa1.jpg",
+  "imagens/camisa2.jpg",
+  "imagens/camisa3.jpg"
+];
+function mudar(i){
+  document.getElementById("maior").src = fotos[i];
+}
+  </script>
+  <script src="produtos.js"></script>
+</body>
+</html>

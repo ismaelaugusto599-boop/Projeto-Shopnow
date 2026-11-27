@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+  <div class="cabeçalho">
+    <img class="logo" src="imagens/logo.png">
+    <span class="selo"><i class="bi bi-shield-check"></i> Compra segura</span>
+    <button class="x" onclick="history.back()"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="voltar">
+    <a href="index.html">
+      <button id="voltar"><i class="bi bi-arrow-left-short"></i> Continuar comprando</button>
+    </a>
+  </div>
+  <div class="conteudo">
+    <div class="metade">
+      <div class="titulo">
+        <i class="bi bi-cart-fill"></i>
+        <span class="negrito">Meu Carrinho</span>
+      </div>
+      <div class="produto" id="produto1" apagar="false">
+        <div class="imagem">
+          <img src="imagens/camisa.jpg" class="img">
+        </div>
+        <div class="texto">
+          <span class="negrito" style="font-size: 3vh;">Camiseta do Nirvana</span>
+          <span class="nnegrito" style="font-size: 2vh;">Tamanho: M</span>
+          <span class="preço" id="preço1">R$56,80</span>
+          <div class="parcela" >
+            <i class="bi bi-tag-fill" style="font-size: 2.5vh;"></i>
+            <span style="font-size: 2vh;">Em até 12x sem juros</span>
+          </div>
+        </div>
+        <div class="botoes">
+          <div class="contador">
+            <button class="menos" onclick="diminuir(0)">—</button>
+            <div id="painel1">1</div>
+            <button class="mais" onclick="aumentar(0)">+</button>
+          </div>
+          <button onclick="excluir(0)" class="lixeira"><i class="bi bi-trash"></i></button>
+        </div>
+      </div>
+      <div class="produto" id="produto2" apagar="false">
+        <div class="imagem">
+          <img src="imagens/guitarra1.jpg" class="img">
+        </div>
+        <div class="texto">
+          <span class="negrito" style="font-size: 3vh;">Guitarra</span>
+          <span class="nnegrito" style="font-size: 2vh;">Modelo: Gibson - Slash</span>
+          <span class="preço" id="preço2">R$12499,99</span>
+          <div class="parcela" >
+            <i class="bi bi-tag-fill" style="font-size: 2.5vh;"></i>
+            <span style="font-size: 2vh;">Em até 12x sem juros</span>
+          </div>
+        </div>
+        <div class="botoes">
+          <div class="contador">
+            <button class="menos" onclick="diminuir(1)">—</button>
+            <div id="painel2">1</div>
+            <button class="mais" onclick="aumentar(1)">+</button>
+          </div>
+          <button onclick="excluir(1)" class="lixeira"><i class="bi bi-trash"></i></button>
+        </div>
+      </div>
+      <div class="aviso" id="aviso" apagar="true">
+        <i class="bi bi-cart-fill" style="font-size: 16vh;"></i>
+        <span class="negrito" style="font-size: 8vh;">Seu carrinho está vazio</span>
+        <span class="nnegrito" style="font-size: 4vh;">adicione produtos ao carrinho</span>
+        <span class="nnegrito" style="font-size: 4vh;">para continuar comprando</span>
+        <button class="continuar" onclick="history.back()">Continuar comprando</button>
+      </div>
+      <div class="finalizar" id="botao">
+        <a href="final.html"><button class="final"><i class="bi bi-lock-fill"></i> Finalizar Compra</button></a>
+      </div>
+    </div>
+    <div class="metade2">
+      <div class="começo">
+        <div class="titulo">
+        <i class="bi-receipt"></i>
+        <span style="font-size: 4vh; font-weight: 700;">Resumo do pedido</span>
+      </div>
+      <div class="subtotal">
+        <span style="font-size: 2.5vh;">Subtotal(<span id="cprodutos"></span> produtos)</span>
+        <span id="resultado1" style="color: black; font-weight: 400; font-size: 2.5vh;"></span>
+      </div>
+        <div class="frete" style="font-size: 2.5vh;">
+          <span>Frete</span>
+          <span style="color: green; margin-left: auto;"><i class="bi bi-truck"></i> Grátis</span>
+        </div>
+      </div>
+      
+      <div class="total">
+        <span style="font-size: 5vh; font-weight: 700;">Total</span>
+        <span id="resultado">0</span> 
+      </div>
+      <form class="cupom" action="" method="get">
+        <input type="text" name="cupom" id="cupom" placeholder="cupom de desconto">
+        <button type="submit" class="aplicar">Aplicar</button>
+      </form>
+    </div>
+  </div>
+  <script src="carrinho.js"></script>
+</body>
+</html>
